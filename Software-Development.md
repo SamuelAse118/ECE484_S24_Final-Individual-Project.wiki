@@ -280,3 +280,6 @@ The uber-inflated scores were dealt with by reducing the ratio of seconds spent 
 ### Screen Types
 
 Originally, this system was coded to utilize LCD I2C to display information. I kept running into an issue when connecting the scoring system to the Arduino Mega that controls the entire system that the screen would not always be able to fully display information. This was the result of a voltage issue, so we changed the hardware and the code from LCD I2C to Adafruit SSD1306 OLED panels. This resulted in an ability to display whatever information necessary and not have to stress voltage constraints within the system.
+
+### Game-Start Detection
+Original design plans (as outlined in group Wiki) utilized optical sensors to start the game. Through actual building and implementation of the entire system, it was found to be more practical to utilize a limit switch to conduct this action instead.
